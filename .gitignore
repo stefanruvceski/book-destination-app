@@ -31,3 +31,6 @@ typings/
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+
+# Local CommonJS copy of decode-uri-component (see vendor/decode-uri-component/index.js)
+!vendor/decode-uri-component/index.js
